@@ -1,0 +1,38 @@
+Run configuration
+amp: False
+batch_size: 32
+dataset_mode: memory
+dataset_size: 2048
+device: cpu
+epochs: 2
+extra_cpu_work: 0
+image_size: 224
+io_delay_ms: 0.0
+lr: 0.001
+model: resnet18
+num_classes: 1000
+num_workers: 0
+output_dir: results
+persistent_workers: False
+pin_memory: False
+prefetch_factor: 2
+run_name: 
+seed: 42
+
+Epoch summaries
+epoch: 1
+avg_data_time_s: 0.002370649999647867
+avg_h2d_time_s: 7.101574738044292e-06
+avg_compute_time_s: 1.3375222343966016
+avg_total_step_time_s: 1.3375308234244585
+total_epoch_time_s: 85.75533909955993
+samples_per_second: 23.881894952596713
+
+epoch: 2
+avg_data_time_s: 0.002279599997564219
+avg_h2d_time_s: 7.3359988164156675e-06
+avg_compute_time_s: 1.3346402577953995
+avg_total_step_time_s: 1.334649107826408
+total_epoch_time_s: 85.56509859999642
+samples_per_second: 23.934992578856043
+
