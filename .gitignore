@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Large outputs (optional)
+results/
+*.csv
+
+# Keep graphs though (optional tweak)
+*.png
+
+# Zips
+*.zip
